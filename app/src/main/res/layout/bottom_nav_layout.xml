@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <data>
+
+    </data>
+
+    <LinearLayout
+        android:id="@+id/bottomNavRoot"
+        android:layout_width="match_parent"
+        android:layout_height="70dp"
+        android:orientation="horizontal"
+        android:background="#FFFFFF"
+        android:weightSum="3"
+        android:gravity="center">
+
+
+        <LinearLayout
+            android:id="@+id/navMap"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:gravity="center">
+
+            <ImageView
+                android:id="@+id/iconMap"
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:tint="#888"
+                android:src="@drawable/map" />
+
+            <TextView
+                android:id="@+id/txtMap"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Map"
+                android:textSize="12sp"
+                android:textColor="#888"
+                android:layout_marginTop="4dp" />
+        </LinearLayout>
+
+        <!-- LIST -->
+        <LinearLayout
+            android:id="@+id/navList"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:gravity="center">
+
+            <ImageView
+                android:id="@+id/iconList"
+                android:tint="#888"
+
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:src="@drawable/list" />
+
+            <TextView
+                android:id="@+id/txtList"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+
+                android:text="List"
+                android:textSize="12sp"
+                android:textColor="#888"
+                android:layout_marginTop="4dp" />
+        </LinearLayout>
+
+
+        <LinearLayout
+            android:id="@+id/navLogin"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:gravity="center">
+
+            <ImageView
+                android:id="@+id/iconLogin"
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:tint="#888"
+                android:src="@drawable/login" />
+
+            <TextView
+                android:id="@+id/txtLogin"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Login"
+                android:textSize="12sp"
+                android:textColor="#888"
+                android:layout_marginTop="4dp" />
+        </LinearLayout>
+
+    </LinearLayout>
+</layout>
